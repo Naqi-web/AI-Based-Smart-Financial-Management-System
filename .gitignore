@@ -1,0 +1,14 @@
+# Local SQLite data. The hosted app keeps its data in PostgreSQL instead.
+data/*.db
+data/*.db-journal
+
+# Secrets. Never commit the real database URL.
+.streamlit/secrets.toml
+.env
+
+# Python caches and tools
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
